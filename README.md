@@ -8,8 +8,8 @@
 
 ### about
 
-Currently a CS student in Boston, graduating spring 2027.
-Backend-leaning, currently deep into the Rust ecosystem learning backend systems and security engineering.
+I am a Computer Science and Pure Math student in Boston, graduating May 2027.
+Currently focusing on Rust ecosystem, learning backend systems and security engineering.
 
 ```
 $ cat me.txt
