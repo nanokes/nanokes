@@ -6,7 +6,7 @@
 
 ---
 
-### ~ about
+### about
 
 Currently a CS student in Boston, graduating spring 2027.
 Backend-leaning, currently deep into the Rust ecosystem learning backend systems and security engineering.
@@ -20,7 +20,7 @@ $ docker run --rm -v "$PWD":/x alpine cat /x/me.txt
 I build things in Rust, then try to break them.
 ```
 
-### ~ stack
+### stack
 
 **Languages** — Rust, Python, TypeScript
 
@@ -30,10 +30,10 @@ I build things in Rust, then try to break them.
 
 **Frontend** — Svelte, React
 
-### ~ projects
+### projects
 
-- `[glassrust](https://github.com/nanokes/glassrust)` — A rust sandbox for running untrusted code or ai agents with live replayable views
+- [glassrust](https://github.com/nanokes/glassrust) — A rust sandbox for running untrusted code or ai agents with live replayable views
 
-### ~ elsewhere
+### elsewhere
 
 [LinkedIn](https://www.linkedin.com/in/gavin-noktes) · [Portfolio](#)
